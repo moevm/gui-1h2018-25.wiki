@@ -55,4 +55,7 @@
 * 	Алгоритм определения комбинация
 * 	Интерфейс
 
+![](https://github.com/moevm/gui-1h2018-25/blob/master/2222.png)
+
+
 ![](https://github.com/moevm/gui-1h2018-25/blob/master/11111.png)
