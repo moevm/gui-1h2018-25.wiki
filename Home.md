@@ -1,4 +1,4 @@
-![](https://github.com/moevm/gui-1h2018-25/blob/master/11111.png) Игра «Покер»
+ Игра «Покер»
 
 Список участников:
 1.	Ильясов Ердос группа 5304
@@ -55,4 +55,4 @@
 * 	Алгоритм определения комбинация
 * 	Интерфейс
 
-![](https://github.com/moevm/gui-1h2018-25/commit/6e8613bdcb94b82122bf53e883a3683d31a8c017)
+![](https://github.com/moevm/gui-1h2018-25/blob/master/11111.png)
