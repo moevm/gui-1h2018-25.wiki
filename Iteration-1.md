@@ -7,6 +7,8 @@
 Главное окно имеет следующий вид:
 ![](https://github.com/moevm/gui-1h2018-25/blob/master/pict1.png)
 
+источник скачивания картинки главного окна: https://hi-news.ru/entertainment/iskusstvennyj-intellekt-nauchilsya-uspeshno-igrat-v-poker.html
+
 Пользователь "Игрок" должен ввести своё имя и нажав на кнопку Play приступить к игре. При нажатии на кнопку Play главное окно закрывается, открывается новое окно "Стол":
 ![](https://github.com/moevm/gui-1h2018-25/blob/master/pict2.png)
 
